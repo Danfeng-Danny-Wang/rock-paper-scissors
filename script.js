@@ -52,7 +52,18 @@ function playRound(humanChoice, computerChoice) {
   }
 }
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
+function playGame(numOfRounds) {
+  const rounds = new Array(numOfRounds);
 
-playRound(humanSelection, computerSelection);
+  for (const round of rounds) {
+    const humanSelection = getHumanChoice();
+    const computerSelection = getComputerChoice();
+
+    playRound(humanSelection, computerSelection);
+  }
+
+  console.log(`Your score: ${humanScore}`);
+  console.log(`Computer's score: ${computerScore}`);
+}
+
+playGame(5);

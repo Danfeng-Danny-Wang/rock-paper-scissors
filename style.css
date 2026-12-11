@@ -1,0 +1,108 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Dancing Script", cursive;
+  background-color: aliceblue;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 64px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 128px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+
+button {
+  background-color: white;
+  color: #2c4961;
+  border: 2px solid #a9c5dc;
+  border-radius: 12px;
+
+  min-width: 120px;
+  padding: 12px 24px;
+
+  font-family: system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #dceeff;
+  border-color: #7199ba;
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+button:focus-visible {
+  outline: 2px solid #2c4961;
+  outline-offset: 4px;
+}
+
+.scores-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 128px;
+}
+
+.score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  background-color: white;
+  color: #2c4961;
+
+  border: 2px solid #a9c5dc;
+  border-radius: 32px;
+  box-shadow: 0 4px 12px rgba(44, 73, 97, 0.1);
+
+  padding: 24px 32px;
+  min-width: 200px;
+}
+
+.score-card h2 {
+  font-size: 28px;
+}
+
+.score-card p {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.score-card.winner {
+  background-color: #f0fdf4;
+  border-color: #86c99b;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.15);
+}

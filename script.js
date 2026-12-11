@@ -56,5 +56,3 @@ function playGame(numOfRounds) {
     console.log("The game ended in a tie!");
   }
 }
-
-playGame(5);
